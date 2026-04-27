@@ -1,0 +1,79 @@
+exp_title;exp_author;exp_version;alfred_version;element_type;name;label_top;label_left;label_right;label_bottom;force_input;default;placeholder;prefix;suffix;description;tree;page_title;unlinked;choice1;choice2;choice3;choice4;choice5;ndecimals;decimal_signs;min;max;choice6;choice7;regex_pattern
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SubmittingButtons;consent;;;;;;;;;;;_content.ExpSection.InformedConsentPage;Einverständniserklärung;False;Ablehnen;Akzeptieren;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_time_1;;"
+Als wie lange empfinden Sie die Dauer der Zusammenarbeit mit dem/der Dozent:in?";;;True;;;;;;_content.ExpSection.mc_scenario_1;Wahrnehmung des Szeanrios 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_time_2;;"
+Wie stark fühlen Sie sich bei dieser Projektarbeit zeitlich unter Druck gesetzt?
+";;;True;;;;;;_content.ExpSection.mc_scenario_1;Wahrnehmung des Szeanrios 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_import;;"
+Als wie wichtig empfinden Sie das eben beschriebene Projekt für Ihr Studium?
+";;;True;;;;;;_content.ExpSection.mc_scenario_1;Wahrnehmung des Szeanrios 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_attrac;;"
+Wie ansprechend wirkt die beschriebene Projektarbeit auf Sie?
+";;;True;;;;;;_content.ExpSection.mc_scenario_1;Wahrnehmung des Szeanrios 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_climate;;"
+Für wie realistisch halten Sie das beschriebene Studienszenario?
+";;;True;;;;;;_content.ExpSection.mc_scenario_1;Wahrnehmung des Szeanrios 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_realism;;"
+Für wie realistisch halten Sie das beschriebene Studienszenario?
+";;;True;;;;;;_content.ExpSection.mc_scenario_2;Wahrnehmung des Szeanrios 2;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextArea;mc_realism_open;"
+Falls Sie etwas an dem Szenario unrealistisch fanden, erläutern Sie bitte näher, welche Aspekte des Szenarios Ihnen unrealistisch erschienen.
+";;;;False;;;;;;_content.ExpSection.mc_scenario_2;Wahrnehmung des Szeanrios 2;False;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_1;;1. Sie kommt den Studierenden persönlich entgegen.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextArea;fq_suspicion_check;"
+Was wurde Ihrer Meinung nach in dieser Studie untersucht?
+";;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_2;Abschluss;False;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceList;gender;;Bitte wählen Sie das Geschlecht aus, zu dem Sie sich zugehörig fühlen.;;;True;1;;;;;_content.ExpSection.FQSection.finalquestionnaire_5;Demographische Angaben;False;noch nicht ausgewählt;weiblich;männlich;divers;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;NumberEntry;age;;Bitte geben Sie Ihr Alter an.;;;True;;;;<div class='input-group-text'>Jahre</div>;;_content.ExpSection.FQSection.finalquestionnaire_5;Demographische Angaben;False;;;;;;0;, .;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;course_of_studies;;Bitte tragen Sie Ihren Studiengang ein.;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_5;Demographische Angaben;False;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextArea;feedback_vortest;Bitte nutzen Sie das folgende Textfeld, um uns Ihre Gedanken, Kritikpunkte und Anregungen zu diesem Experiment mitzuteilen.;;;;False;;;;;;_content.ExpSection.EndSection.feedback_vortest;Vortest Feedback;False;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;fq_srsi;;;;;True;;;;;;_content.ExpSection.EndSection.seriousness;Abschlussfrage;False;1;2;3;4;5;;;;;6;7;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_first_name;;Bitte geben Sie Ihren Vornamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_last_name;;Bitte geben Sie Ihren Nachnamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_date_of_birth;;Bitte geben Sie Ihr Geburtsdatum ein;;;True;;;;<div class='input-group-text'>TT.MM.JJJJ</div>;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^(0[1-9]|[12][0-9]|3[01])[-/.](0[1-9]|1[012])[-/.](19|20)\d\d$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_email;;Bitte geben Sie Ihre E-Mail-Adresse ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_phone;;Bitte geben Sie Ihre Telefonnummer ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^\+?(?:[0-9]\x20?){6,14}[0-9]$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_iban;;Bitte geben Sie Ihre IBAN ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^DE\d{2}\s?([0-9a-zA-Z]{4}\s?){4}[0-9a-zA-Z]{2}$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_bic;;Bitte geben Sie Ihren BIC ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[a-zA-Z]{6}[0-9a-zA-Z]{2}([0-9a-zA-Z]{3})?$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_street;;Bitte geben Sie den Straßennamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_house_number;;Bitte geben Sie die Hausnummer ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_postal_code;;Bitte geben Sie die Postleitzahl ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[0-9]{5}$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_city;;Bitte geben Sie den Stadtnamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextEntry;exp_reg_country;;Bitte geben Sie den Ländernamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;RegEntry;exp_reg_various;;Bitte geben Sie verschiedene Informationen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^..*$
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_2;;2. Sie teilt der Gruppe ihre Ansichten klar und deutlich mit.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_3;;3. Durch kleine Dinge macht sie es angenehm, ein Mitglied der Projektgruppe zu sein.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_4;;4. Sie nutzt die Gruppe, um ihre neuen Ideen auszuprobieren.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_5;;5. Sie ist leicht zu verstehen in dem, was sie sagt.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_6;;6. Sie herrscht mit eiserner Hand.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_7;;7. Sie findet Zeit, den Studierenden zuzuhören.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_8;;8. Sie tadelt mangelhafte Arbeit.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_9;;9. Sie spricht in einer Art und Weise, dass das Gesagte nicht in Frage gestellt wird.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_10;;10. Sie schottet sich gegenüber anderen ab.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_11;;11. Sie weist den Studierenden ganz bestimmte Aufgaben zu.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_12;;12. Sie steht den Studierenden in persönlichen Fragen zur Seite.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_13;;13. Sie teilt die zu erledigende Arbeit zeitlich ein.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_14;;14. Sie hält Leistungsstandards aufrecht.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_15;;15. Sie lehnt es ab, ihr Handeln zu erklären.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_16;;16. Sie veranlasst Dinge, ohne Rücksprache mit den Studierenden zu halten.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_17;;17. Sie unterstützt die Studierenden bei dem, was sie tun.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_18;;18. Sie achtet besonders darauf, dass Termine eingehalten werden.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_19;;19. Sie behandelt die Studierenden als gleichberechtigte Partner*innen.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_20;;20. Sie besteht darauf, dass die Studierenden ihre Arbeit in jeder Einzelheit nach festgelegten Anweisungen erledigen.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_21;;21. Sie ist zu Änderungen bereit.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_22;;22. Sie achtet darauf, dass ihre Position von den Studierenden respektiert wird.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_23;;23. Sie ist freundlich und leicht zugänglich.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_24;;24. Sie fordert, dass die Studierenden Regeln und Standards befolgen.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_25;;25. In Gesprächen mit den Studierenden sorgt sie für eine entspannte Atmosphäre.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_26;;26. Sie lässt die Studierenden wissen, was von ihnen erwartet wird.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_27;;27. Sie setzt die Vorschläge der Studierenden in die Tat um.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_28;;28. Sie achtet darauf, dass die Studierenden ihre Arbeitskraft voll einsetzen.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_29;;29. Sie versichert sich der Zustimmung der Studierenden, bevor sie wichtige Angelegenheiten in die Wege leitet.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;LBDQ_30;;30. Sie achtet darauf, dass die Arbeit der einzelnen Studierenden aufeinander abgestimmt ist.;;;True;;;;;;_content.ExpSection.FQSection.LBDQ;Wahrnehmung des/der Dozent:in 1;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;SingleChoiceBar;mc_realism_profil;;"
+Als wie realistisch empfinden Sie die eben präsentierte Lehrevaluation?
+";;;True;;;;;;_content.ExpSection.FQSection.mc_profil_2;Wahrnehmung des/der Dozent:in 2;False;1;2;3;4;5;;;;;;;
+pretest_ma_boejul;jrollwage;0.4;2.0.0b12;TextArea;mc_realism_profil_open;"
+Falls Sie etwas an der Lehrevaluation unrealistisch fanden, erläutern Sie bitte näher, welche Aspekte Ihnen unrealistisch erschienen.
+";;;;False;;;;;;_content.ExpSection.FQSection.mc_profil_2;Wahrnehmung des/der Dozent:in 2;False;;;;;;;;;;;;

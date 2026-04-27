@@ -1,0 +1,43 @@
+exp_title;exp_author;exp_version;alfred_version;element_type;name;label_top;label_left;label_right;label_bottom;force_input;default;placeholder;prefix;suffix;description;tree;page_title;unlinked;choice1;choice2;choice3;choice4;choice5;choice6;choice7;ndecimals;decimal_signs;min;max;regex_pattern
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SubmittingButtons;consent;;;;;;;;;;;_content.ExpSection.InformedConsentPage;Einverständniserklärung;False;Ablehnen;Akzeptieren;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_time_1;;"
+Wie lange empfinden Sie die Dauer der Zusammenarbeit mit dem/der Projektleiter:in?";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_time_2;;"
+Wie stark empfinden Sie sich in diesem Szenario zeitlich unter Druck gesetzt?
+";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_import;;"
+Als wie wichtig empfinden Sie die eben beschriebene Projektarbeit für das Unternehmen?
+";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_attrac;;"
+Wie ansprechend wirkt die beschriebene Projektarbeit auf Sie?
+";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_climate;;"
+Wie gut oder schlecht ist Ihrer Meinung nach das Betriebsklima in dem zuvor beschriebenen Unternehmen?
+";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;mc_realism;;"
+Für wie realistisch halten Sie das beschriebene Unternehmensszenario?
+";;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;1;2;3;4;5;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextArea;mc_realism_open;"
+Falls Sie etwas an dem Szenario unrealistisch fanden, erläutern Sie bitte näher, welche Aspekte des Szenarios Ihnen unrealistisch erschienen.
+";;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_1;Abschluss 1;False;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextArea;fq_suspicion_check;"
+Was wurde Ihrer Meinung nach in dieser Studie untersucht?
+";;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_2;Abschluss 2;False;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceBar;fq_srsi;;;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_3;Abschluss 3;False;1;2;3;4;5;6;7;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;SingleChoiceList;gender;;Bitte wählen Sie das Geschlecht aus, zu dem Sie sich zugehörig fühlen.;;;True;1;;;;;_content.ExpSection.FQSection.finalquestionnaire_5;Abschluss 5;False;noch nicht ausgewählt;weiblich;männlich;divers;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;NumberEntry;age;;Bitte geben Sie Ihr Alter an.;;;True;;;;<div class='input-group-text'>Jahre</div>;;_content.ExpSection.FQSection.finalquestionnaire_5;Abschluss 5;False;;;;;;;;0;, .;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;course_of_studies;;Bitte tragen Sie Ihren Studiengang ein.;;;True;;;;;;_content.ExpSection.FQSection.finalquestionnaire_5;Abschluss 5;False;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextArea;feedback_vortest;Bitte nutzen Sie das folgende Textfeld, um uns Ihre Gedanken, Kritikpunkte und Anregungen zu diesem Experiment mitzuteilen.;;;;True;;;;;;_content.ExpSection.EndSection.feedback_vortest;Vortest Feedback;False;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_first_name;;Bitte geben Sie Ihren Vornamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_last_name;;Bitte geben Sie Ihren Nachnamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_date_of_birth;;Bitte geben Sie Ihr Geburtsdatum ein;;;True;;;;<div class='input-group-text'>TT.MM.JJJJ</div>;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^(0[1-9]|[12][0-9]|3[01])[-/.](0[1-9]|1[012])[-/.](19|20)\d\d$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_email;;Bitte geben Sie Ihre E-Mail-Adresse ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_phone;;Bitte geben Sie Ihre Telefonnummer ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^\+?(?:[0-9]\x20?){6,14}[0-9]$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_iban;;Bitte geben Sie Ihre IBAN ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^DE\d{2}\s?([0-9a-zA-Z]{4}\s?){4}[0-9a-zA-Z]{2}$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_bic;;Bitte geben Sie Ihren BIC ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[a-zA-Z]{6}[0-9a-zA-Z]{2}([0-9a-zA-Z]{3})?$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_street;;Bitte geben Sie den Straßennamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_house_number;;Bitte geben Sie die Hausnummer ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_postal_code;;Bitte geben Sie die Postleitzahl ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^[0-9]{5}$
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_city;;Bitte geben Sie den Stadtnamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;TextEntry;exp_reg_country;;Bitte geben Sie den Ländernamen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;
+pretest_ba_sebklin;jrollwage;0.1;2.0.0b12;RegEntry;exp_reg_various;;Bitte geben Sie verschiedene Informationen ein;;;True;;;;;;_content.ExpSection.SelRegSection.exp_registration;Registrierung;True;;;;;;;;;;;;^..*$

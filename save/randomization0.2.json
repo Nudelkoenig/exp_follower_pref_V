@@ -1,0 +1,741 @@
+{
+    "assignment_ongoing": false,
+    "exp_id": "d83546c74d9948boejultest",
+    "exp_version": "0.2",
+    "mode": "strict",
+    "random_seed": 1618402787.7831492,
+    "slots": [
+        {
+            "condition": "shortterm_is_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "92cc6521c14e471597248dd14948f43c",
+                    "timestamp": 1618399449.408312
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "877fe367a94646dc8ce67aa0e13f6ef6",
+                    "timestamp": 1618399469.0373414
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "98748adc910841298ab6e80740a48bcc",
+                    "timestamp": 1618399515.1477883
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "a6a1796649054745840c2c88014644f1",
+                    "timestamp": 1618399542.3992162
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "642b465722d04dafb7df7029285ccbc7",
+                    "timestamp": 1618399592.252554
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "d5993902add44aacb43b0389f0a6de5a",
+                    "timestamp": 1618399728.2656178
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_b",
+            "finished": true,
+            "sessions": [
+                {
+                    "id": "3d451f3328ad47ccbe5408da573f965a",
+                    "timestamp": 1618399755.4539092
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "26d9fb2c0d674b7382d5aac2e0da4481",
+                    "timestamp": 1618399862.8895946
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "d80b40a6d4e141039cd77810739e6849",
+                    "timestamp": 1618399878.31276
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "51c2c58c69364d43a48beeeedc53d38d",
+                    "timestamp": 1618400031.2146554
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "8142f7452b7c4e1eba89c44574e921ef",
+                    "timestamp": 1618400136.4778972
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "a484502bd36b4deda9813a8dc8705cde",
+                    "timestamp": 1618400153.3068888
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "55e36eb9905e49968c84df5099cb06d6",
+                    "timestamp": 1618400297.2416615
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "df1e5b46e6784130a8a8d3fe862b4883",
+                    "timestamp": 1618401377.2850914
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "9652701a9cc04eeaa48bff711b5653bf",
+                    "timestamp": 1618401605.187617
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "988a8758ec3146d88b6b694baa07fc11",
+                    "timestamp": 1618401686.0287402
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "fbf58d3acef948dd97bf2d6c98afca74",
+                    "timestamp": 1618401706.0237463
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "c1c71274920f4a8d8b85320b20726c36",
+                    "timestamp": 1618401812.618011
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "14773895b9e94d8faf4288210f2782ff",
+                    "timestamp": 1618401914.9635527
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "ee37e978438c470a9c3ae6028ad4e3c1",
+                    "timestamp": 1618401956.2657478
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "9636b5a5144a4d07be57330a343ca24c",
+                    "timestamp": 1618402071.7108724
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "3715f5ee39db4d9697f853bc4772e6a2",
+                    "timestamp": 1618402140.4746568
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "322a2e6415584b75b34a98bea3e61878",
+                    "timestamp": 1618402184.3282506
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "65fefc69a9044bb1b159d154650de0cf",
+                    "timestamp": 1618402326.6737647
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "770347221e424ce9b9530d85dc5717ae",
+                    "timestamp": 1618402448.108182
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "9e1db1aee3864e8c86ba829a585105f4",
+                    "timestamp": 1618402516.5901399
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "2a35e72a061e4f78bb7b01ad0845500c",
+                    "timestamp": 1618402559.1888828
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "54051b1e60c5416bbafb22dae1e8f79b",
+                    "timestamp": 1618402607.8700178
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_a",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "b9fe20eb9202434abd7463c7290d5f7b",
+                    "timestamp": 1618402654.4008498
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "5e3f6443b02d465e9748575a7442a121",
+                    "timestamp": 1618402715.181323
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_b",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "e27b39dae2f34b819adf7bd141848c65",
+                    "timestamp": 1618402786.936369
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_male_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_is_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_female_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "short_lp_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_is_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm_cons_male_a",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm_cons_female_b",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        }
+    ],
+    "type": "condition_data"
+}

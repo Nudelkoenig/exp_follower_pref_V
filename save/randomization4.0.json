@@ -1,0 +1,1095 @@
+{
+    "assignment_ongoing": false,
+    "exp_id": "d83546c74d9948cbbb9caabb66b1c00b",
+    "exp_version": "4.0",
+    "mode": "strict",
+    "random_seed": 1617872984.3518047,
+    "slots": [
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "8ba40a74d0954626afdd0ff8abaf8002",
+                    "timestamp": 1617872983.6892009
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "control",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_only",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "screening_with_warning",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        }
+    ],
+    "type": "condition_data"
+}

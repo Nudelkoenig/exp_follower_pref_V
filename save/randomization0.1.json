@@ -1,0 +1,418 @@
+{
+    "assignment_ongoing": false,
+    "exp_id": "d83546c74d9948sebklintest",
+    "exp_version": "0.1",
+    "mode": "strict",
+    "random_seed": 1618324463.649835,
+    "slots": [
+        {
+            "condition": "shortterm",
+            "finished": true,
+            "sessions": [
+                {
+                    "id": "902e5e04dd164331b2667046dd3cbf7f",
+                    "timestamp": 1617975592.9165726
+                },
+                {
+                    "id": "c269ebf8be0c46319cb3852f989ff53e",
+                    "timestamp": 1618323124.6100318
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "69d05499e25c4b0f8bff514ebf06481f",
+                    "timestamp": 1617975613.3744714
+                },
+                {
+                    "id": "5ddd93f926fb46319e3949cea0f28d68",
+                    "timestamp": 1618324205.591711
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "9de3103e2b564acbb6e1ef4f58c3cede",
+                    "timestamp": 1618324346.2440958
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "08dea30a1e21429d812841c9b6c470c9",
+                    "timestamp": 1618324374.6273637
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "da56d0fd60c44e5aa95d6ed276ea7b35",
+                    "timestamp": 1618324391.2874334
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "49eef9a3d100410aa95bdab7149cf845",
+                    "timestamp": 1618324399.9828086
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "f20c768d210b49168e1fb5b735c76ea3",
+                    "timestamp": 1618324441.437082
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [
+                {
+                    "id": "3ff17e442f994aa1b62c2c2bc26d20f9",
+                    "timestamp": 1618324462.903155
+                }
+            ],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "shortterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        },
+        {
+            "condition": "longterm",
+            "finished": false,
+            "sessions": [],
+            "timeout": 86400
+        }
+    ],
+    "type": "condition_data"
+}
